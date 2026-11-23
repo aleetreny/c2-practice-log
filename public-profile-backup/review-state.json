@@ -1,5 +1,5 @@
 {
-  "checksum": "2cf39fb41f8bd5c46fa14557cb3bb6207e9ead2bbea68fd113c1ceaba3942bd3",
+  "checksum": "b48a762f5bc4d6be70073a4be273baec8a15c0807260dc90e5fdb9e1dce3521e",
   "errorReviewSettings": {
     "againWeight": 2.25,
     "knownWeight": 0.25,
@@ -1641,7 +1641,7 @@
     }
   },
   "errorReviewUpdatedAt": 1783752687340,
-  "generatedAt": "2026-11-16T12:41:10.885Z",
+  "generatedAt": "2026-11-23T14:32:00.415Z",
   "profile": "Aleetreny",
   "version": 1,
   "vocabularyReviewSettings": {

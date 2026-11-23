@@ -1,13 +1,13 @@
 {
   "attemptCount": 85,
-  "checksum": "f8b9bd860c033e73072e67073dbe8525a90128d786fa12a3237bca81449aab59",
+  "checksum": "4f6638f6c584ce7a22372cd3e2c919fe993d5b0e39ef7f2acf3d92ed298b012c",
   "files": {
-    "history.json": "7b8a2b7b54b781b5f5c2211fd2ea3cebc8d335965b5c920a680f186bb80f50ee",
-    "latest.json": "86412c67b912ff3a15162564110a26f997a71c27846e85c9468427e65b156707",
-    "review-state.json": "ddfac70219d0770e1a249541d46c94a4bbdc76f9584f158b5f7883a0621a9c8d",
-    "vocabulary.json": "2f467a53d963f421f898c91ce777f60079d34c8924d69827bd21b6459c95f0bb"
+    "history.json": "9517fc988d82b546e875c63e81a1183cd2c670ccd0a411809f80d4f14c9b0321",
+    "latest.json": "8779ab286e418a625b654b94a8488e86a2cc67b41c3f5afafdae0f46d773dd4e",
+    "review-state.json": "a9867995c7e77447ed6361e7c8f3ecdf43fbde9f0b7164f1103df777624e574d",
+    "vocabulary.json": "569071cbdd913665409e787ff4253b208fcd275a77c5e84a7e47d6b89e6d5aaf"
   },
-  "generatedAt": "2026-11-16T12:41:10.885Z",
+  "generatedAt": "2026-11-23T14:32:00.415Z",
   "profile": "Aleetreny",
   "sections": {
     "listening": 17,
